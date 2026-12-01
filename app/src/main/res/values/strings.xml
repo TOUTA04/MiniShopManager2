@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MiniShopManager</string>
+
+    <!-- Login -->
+    <string name="login_title">Connexion MiniShop</string>
+    <string name="hint_username">Nom de l\'utilisateur</string>
+    <string name="remember_me">Se souvenir de moi</string>
+    <string name="btn_login">Connexion</string>
+    <string name="error_empty_name">Veuillez saisir votre nom</string>
+
+    <!-- Accueil -->
+    <string name="welcome">Bienvenue %1$s !</string>
+    <string name="btn_catalogue">Voir le catalogue</string>
+    <string name="btn_panier">Mon panier</string>
+    <string name="btn_profile">Mon profil</string>
+    <string name="btn_logout">Déconnexion</string>
+
+    <!-- Profil -->
+    <string name="profile_title">Mon profil</string>
+    <string name="profile_name">Nom : %1$s</string>
+    <string name="profile_count">Articles dans le panier : %1$d</string>
+    <string name="profile_total">Montant du panier : %1$d DT</string>
+
+    <!-- Catalogue / panier -->
+    <string name="catalogue_title">Catalogue</string>
+    <string name="panier_title">Mon panier</string>
+    <string name="panier_vide">Votre panier est vide</string>
+    <string name="panier_astuce">Appui long sur un article pour le retirer</string>
+    <string name="btn_vider">Vider le panier</string>
+    <string name="total">Total : %1$d DT</string>
+    <string name="prix">%1$d DT</string>
+    <string name="ajoute_panier">%1$s ajouté au panier</string>
+    <string name="supprime_panier">%1$s retiré du panier</string>
+    <string name="panier_vide_toast">Panier vidé</string>
+</resources>
